@@ -10,7 +10,7 @@ const FBAdsLanding: React.FC = () => {
     document.body.appendChild(script);
 
     // Set page title and meta preview tags
-    document.title = "Auto Body Shop Owners ONLY | We Guarantee Results | Revenue Hunters";
+    document.title = "Auto Body Shop Owners ONLY | Looking to Grow";
 
     const setMeta = (property: string, content: string, isName = false) => {
       const attr = isName ? 'name' : 'property';
@@ -23,17 +23,26 @@ const FBAdsLanding: React.FC = () => {
       el.setAttribute('content', content);
     };
 
-    const title = "Auto Body Shop Owners ONLY | We Guarantee Results";
-    const desc = "We get body shops 10 dent and hail customers in 3 weeks or your money back. Performance-based revenue growth for collision & PDR shops.";
+    const removeMeta = (property: string, isName = false) => {
+      const attr = isName ? 'name' : 'property';
+      const el = document.querySelector(`meta[${attr}="${property}"]`);
+      if (el && el.parentNode) {
+        el.parentNode.removeChild(el);
+      }
+    };
+
+    const title = "Auto Body Shop Owners ONLY | Looking to Grow";
     const imgUrl = window.location.origin + "/og-image.jpg";
 
-    setMeta('description', desc, true);
+    // Remove the description line completely so no description appears in link previews
+    removeMeta('description', true);
+    removeMeta('og:description');
+    removeMeta('twitter:description', true);
+
     setMeta('og:title', title);
-    setMeta('og:description', desc);
     setMeta('og:image', imgUrl);
     setMeta('og:url', window.location.href);
     setMeta('twitter:title', title, true);
-    setMeta('twitter:description', desc, true);
     setMeta('twitter:image', imgUrl, true);
 
     return () => {
@@ -59,7 +68,7 @@ const FBAdsLanding: React.FC = () => {
             Auto Body Shop Owners ONLY
           </h1>
           <div className="text-yellow-400 font-heading font-black uppercase tracking-wider text-3xl sm:text-4xl md:text-5xl lg:text-6xl mb-2.5 drop-shadow-lg leading-tight">
-            We Guarantee Results
+            Looking to Grow
           </div>
           <p className="text-accent-cyan font-extrabold text-xl sm:text-2xl md:text-3xl mb-4 sm:mb-5 tracking-wide flex items-center justify-center gap-2">
             Watch how we do it 👇
@@ -69,7 +78,7 @@ const FBAdsLanding: React.FC = () => {
           <div className="w-full max-w-lg md:max-w-xl lg:max-w-2xl mx-auto bg-white/10 p-1.5 sm:p-2 rounded-xl shadow-2xl backdrop-blur-sm border border-white/10 mb-4">
             <div className="rounded-lg overflow-hidden shadow-inner" style={{ position: 'relative', paddingBottom: '55.90062111801242%', height: 0 }}>
               <iframe 
-                src="https://www.loom.com/embed/f25241b249484c11934a6fa18ff16692" 
+                src="https://www.loom.com/embed/54320f0cd5874c3ab5de20526c051257" 
                 frameBorder="0" 
                 allowFullScreen 
                 style={{ position: 'absolute', top: 0, left: 0, width: '100%', height: '100%' }}
