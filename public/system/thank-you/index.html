@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>You're in · Booked Solid System</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Orbitron:wght@500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/system/style.css">
+<script>window.OSS_TRACK={"pixelId":"","endpoint":"","frontPrice":97,"debug":true,"page":"thank-you"};</script>
+<script src="/system/js/oss-track.js"></script>
+</head>
+<body data-page="thank-you">
+
+<header class="hero">
+  <div class="wrap narrow">
+    <p class="brand">Booked Solid System</p>
+    <h1>You're in.</h1>
+    <p class="sub">Check your email. Your login is on the way.</p>
+  </div>
+</header>
+<section>
+  <div class="wrap narrow">
+    <div class="ty-box">
+      <p class="eyebrow">Step 1</p>
+      <h3>Open the Blueprint</h3>
+      <p>We emailed you your login. Tap the link to start watching. It works on your phone.</p>
+      
+    </div>
+    <div class="ty-box">
+      <p class="eyebrow">Step 2 · 60 seconds</p>
+      <h3>Two ways to use this</h3>
+      <div class="embed-ph">60-sec video &quot;two ways to use this&quot; (to record)</div>
+    </div>
+    <div class="ty-box credit">
+      <p class="eyebrow">Your credit</p>
+      <h3>What you paid today counts if we do it for you.</h3>
+      <p>Start within 30 days. Then all you paid today comes off your first month.</p>
+      <p class="countdown"><b data-credit-days>30</b> days left · ends <span data-credit-date>…</span></p>
+    </div>
+    <div class="ty-box">
+      <p class="eyebrow">Step 3 · optional</p>
+      <h3>Want us to do it for you?</h3>
+      <p>We install the whole system in your account and run it with you. Book a 20-minute intro call. You'll answer a few quick questions, then pick a time. We'll see if it's a fit and go over pricing. <a href="/system/dfy/">What's included</a></p>
+      <a class="btn" href="/system/dfy/#book">Book a call</a>
+    </div>
+<script>
+/* Setup-credit countdown: day 0 = first time this buyer sees the thank-you page (the CRM email shows the real deadline). */
+(function(){var k='nfu_credit_start',s=+localStorage.getItem(k);if(!s){s=Date.now();localStorage.setItem(k,s);}
+var end=new Date(s+30*864e5),left=Math.max(0,Math.ceil((end-Date.now())/864e5));
+document.querySelector('[data-credit-days]').textContent=left;
+document.querySelector('[data-credit-date]').textContent=end.toLocaleDateString('en-US',{month:'long',day:'numeric'});})();
+</script>
+  </div>
+</section>
+<footer><div class="wrap"><p>© 2026 Booked Solid System.</p></div></footer>
+</body>
+</html>
